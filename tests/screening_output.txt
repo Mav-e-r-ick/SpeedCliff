@@ -1,0 +1,2 @@
+TOTAL {'roads': 7263, 'km': 56381, 'audit': 6000, 'noaudit': 1263, 'stops': 16537, 'villages': 13553, 'schools': 4130, 'roads_with_stop': 6238, 'noaudit_with_stop': 982, 'stops_noaudit': 1841, 'schools_noaudit': 408, 'pop_noaudit': 1948658, 'slow_anyway': 2612, 'bad_points': 24144, 'no_geometry': 8}
+VAL {'flag_n': 13553, 'flag_hit': 4324, 'ctrl_n': 13478, 'ctrl_hit': 1186} {'flag': 0.319, 'ctrl': 0.088}
