@@ -73,9 +73,7 @@ Tests: `node tests/geometry.test.js`. App test: see `tests/run_app_test.py`.
 State rural road agencies, at design and at handover, with the district road safety committee. Needs: one phone, one tape, one trained engineer or student, and half a day per road. It adds to CoERS's DDHI and Sanjaya work, which starts from recorded crashes.
 
 ## Team
-
-| Name | Role |
-| --- | --- |
-| `ADD` | `ADD` |
+Team Name:- Accident
+Member Name:- Buddharatna Hingole
 
 See `CREDITS.md` for every dataset, model and library.
