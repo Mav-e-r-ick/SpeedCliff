@@ -3,7 +3,7 @@
 **Fix the village entry before the first crash.**
 Road Safety Hackathon 2027, CoERS IIT Madras. Theme 01: Safer Speeds on Rural Roads and Highways.
 
-Live app: https://mav-e-r-ick.github.io/SpeedCliff/app/ · Demo video: `ADD LINK` · Pitch deck: `ADD LINK`
+Live app: https://mav-e-r-ick.github.io/SpeedCliff/app/ ·
 
 ## The problem
 
